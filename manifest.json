@@ -1,0 +1,21 @@
+{
+  "name": "Neon Snake Game",
+  "short_name": "Snake",
+  "description": "A classic snake game built with pure HTML/CSS/JS.",
+  "start_url": "./snake.html",
+  "display": "standalone",
+  "background_color": "#1a1a1a",
+  "theme_color": "#4CAF50",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
